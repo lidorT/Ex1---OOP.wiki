@@ -3,4 +3,6 @@ This project represent three different objects that are connected to each other 
 On this wiki we will explain every method that we crate for each object.
 ## [1. Monom](https://github.com/lidorT/Ex1---OOP/wiki/Monom)
 ## [2. Polynom](https://github.com/lidorT/Ex1---OOP/wiki/Polynom)
-## 3. ComplexFunction
+## 3. Polynom_able
+## 4. Complex Function
+## 5. Sources
