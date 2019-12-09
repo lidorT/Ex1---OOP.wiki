@@ -11,7 +11,7 @@ On this wiki we will explain every method that we crate for each object.
 
 ## Interfaces:
 
-### 1. Polynom_able
+### [1. Polynom_able ](https://github.com/lidorT/Ex1---OOP/wiki/Polynom_able)
 
 
 
