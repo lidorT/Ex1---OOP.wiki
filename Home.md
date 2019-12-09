@@ -7,9 +7,13 @@ On this wiki we will explain every method that we crate for each object.
 ### 3. Complex Function
 
 
+
+
 ## Interfaces:
 
 ### 1. Polynom_able
+
+
 
 
 ## Sources:
