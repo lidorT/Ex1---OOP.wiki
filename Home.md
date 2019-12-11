@@ -18,7 +18,7 @@ On this wiki we will explain every method that we crate for each object.
 ### [5. stdDraw](https://github.com/lidorT/Ex1---OOP/wiki/stdDraw)
 
 ## Other Classes:
-### [1. Range ](https://github.com/lidorT/Ex1---OOP/wiki/Polynom_able)
+### [1. Range ](https://github.com/lidorT/Ex1---OOP/wiki/Range)
 
 ## Sources:
 
