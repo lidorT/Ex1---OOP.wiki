@@ -99,3 +99,25 @@ first we crate an int counter , a double named sum a temp node named temp , a te
 **private Operation get_op(int Index, String str)-** This function return an operation witch found before the open character '(' in index "index" from the input. index is the index of the open character '(' to do so we create a String named temp whichi is a substring of the given string from (Index-3, Index) we temp string now 4 times and if it is equal to "mul" / "div" / "min" / "max" we return its operator correctly if its not equal to one of those strings we change temp to be substring(Index-4,Index) (we assume here that it may be a 4 digits operator) so we will check it again with "plus" or "comp" at the end we will return the operation.
 
 
+**int Check_case(int start,int Comma,int end, String str)-** This function return an Integer that represent us one of the following cases : 
+_case 1:_ Operator(function1,function2)
+_case 2:_ Operator("",function3)
+_case 3:_ Operator(function4,"")
+start - the index of '(' , Comma  - the index of ',' , end - the index of ')',str - a String that represent a ComplexFunction, Case - an Integer that represent a case. we do this with a spesific substrings that checks the value of the given str after the cuts and according to the empty string that we get we know which case it is.
+
+**boolean CheckString (String s)-** This function send the String s to 2 functions in order to check if the String is equal. s - a String that represent a ComplexFunction. flag - true, if the string is legal. ,  flag - false, if the string is illegal.  this functions simply sends the given string to 2 other private functions that will explained later on named CheckComma and CheckOperators if one of them is false we change flag to false and return it.
+
+**boolean CheckComma (String s)-** this function help us check if the number of the next characters: "("    ","     ")" is equal in order to determinate if the String is legal.s - a String that represent a ComplexFunction . flag = true, if the string is legal, flag = false, if the string is illegal. we used three counters at this function open_counter , close_counter and comma_counter if one of the values is not equal to the other then the string is illegal and flag is changed to false.
+
+**boolean CheckOperators (String s)-** This function receives  a String s in order to check if behind each character "(" there is legal Operation. s - a String that represent a ComplexFunction , flag - true. if the string is legal else false.
+we did this function with a loop that runs on the entire string and each time we find the character '(' we sent a temp op named Op to the get_op function with the index of i and the current string if get_op returns that the operation is None we change flag to false and at the end of the loop we return flag.
+
+**Operation get_operator(String str)-** This function set the operation op from a given string. is a String that represent a operator. we check with switch and cases if the stinrg is "plus" / "min " / " mul" and more and if it so we return the correct operator.
+
+**int get_op_length(int Index, String str)-** This is a function that return the length of a specific Operation. Index - the index that represent the character "(" , str - The string from InitFromString,ans - Integer that represent the operation length . we do this with ifs , if our string is equal to to "mul" / " div"  and more then we know its length is 3 else we check with 4 digits operator and return 4.
+
+**ArrayList<Node> ArrayListCopy(ComplexFunction cf)-** This function return an ArrayList<Node> that contain deep copy of cf.PolynomList. cf - ComplexFunction which we want to copy. copy - PolynomList that contain cf ArrayList<Node>.
+simple an iterator that runs on the entire list and creates nodes with the input arrayList data and inserting them into a temp arrayList and returns her.
+
+**ArrayList<Node> CombineLists(ArrayList<Node> list1,Operation op, ArrayList<Node> list2)-** * This function return an ArrayList<Node> that contain 2 ArrayLists, list1.PolynomList and list2.PolynomList and between them we insert Operation op. list1 - an ArrayList<Node> , op - Operation op , list2 - an ArrayList<Node>,  copy - ArrayList<Node> that contain list1.PolynomList and list2.PolynomList.  to do so we create an iterator that will run on list 1 and make a deep copy of her nodes , after that we set this list last node G_op to the correct operator and then we start to deep copy the nodes on list2 and add them to the the ans list which is the final list that we will return.
+
