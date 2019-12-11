@@ -15,6 +15,7 @@ On this wiki we will explain every method that we crate for each object.
 ### [2. Functions](https://github.com/lidorT/Ex1---OOP/wiki/Functions) 
 ### [3. Complex_function](https://github.com/lidorT/Ex1---OOP/wiki/complex_function)
 ### [4. Cont_function](https://github.com/lidorT/Ex1---OOP/wiki/cont_function)
+### [5. stdDraw](https://github.com/lidorT/Ex1---OOP/wiki/stdDraw)
 
 ## Sources:
 
