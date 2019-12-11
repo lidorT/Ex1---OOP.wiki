@@ -17,6 +17,9 @@ On this wiki we will explain every method that we crate for each object.
 ### [4. Cont_function](https://github.com/lidorT/Ex1---OOP/wiki/cont_function)
 ### [5. stdDraw](https://github.com/lidorT/Ex1---OOP/wiki/stdDraw)
 
+## Other Classes:
+### [1. Range ](https://github.com/lidorT/Ex1---OOP/wiki/Polynom_able)
+
 ## Sources:
 
 ### [Wikipedia Monomial](https://en.wikipedia.org/wiki/Monomial)
