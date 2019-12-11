@@ -4,7 +4,7 @@ On this wiki we will explain every method that we crate for each object.
 ## Objects:
 ### [1. Monom](https://github.com/lidorT/Ex1---OOP/wiki/Monom)
 ### [2. Polynom](https://github.com/lidorT/Ex1---OOP/wiki/Polynom)
-### 3. Complex Function
+### [3. Complex Function](https://github.com/lidorT/Ex1---OOP/wiki/Complex-Function)
 
 
 
