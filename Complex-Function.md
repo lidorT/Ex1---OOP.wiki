@@ -28,7 +28,7 @@
 
 **ComplexFunction(Polynom p)-** This contractor creates ComplexFunction that holds Polynom p. (p - represent an Object from type Polynom).
 
-**ComplexFunction(function f1,Operation op, function f2)-* this functions gets two functions and an operation. after getting the inputs we check the instance of the functions , if both of them are Polynoms so we create a "temp" Node that holds both of them and we set his P_op to be the input operations.
+**ComplexFunction(function f1,Operation op, function f2)-** this functions gets two functions and an operation. after getting the inputs we check the instance of the functions , if both of them are Polynoms so we create a "temp" Node that holds both of them and we set his P_op to be the input operations.
 if we get 1 function which is at the instance of ComplexFunction and the other functions is a Polynom we create a "temp" Node that will hold the polynom and set his left to be the input f1, his P_op to be None and his right to be null and his G_op to be the given "op" input. After that we are using a copy function that makes a deep copy of an ArrayList , each node we copy we insert into "this" and the final result is that we have a ComplexFunction that holds all the input data.
 If we get two ComplexFunctions as f1 and f2 we create two ArrayLists and inserting each Node of the lists to "this" after inserting each Node of List1(which is the ArrayList of f1) we set the last Node G_op to be the input "op" and starts to insert all the f2 Nodes into " this " aswell, inserting all the Nodes is done by a Node iterator.
 
