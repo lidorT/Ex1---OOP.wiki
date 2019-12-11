@@ -13,7 +13,7 @@ On this wiki we will explain every method that we crate for each object.
 
 ### [1. Polynom_able ](https://github.com/lidorT/Ex1---OOP/wiki/Polynom_able)
 ### [2. Functions](https://github.com/lidorT/Ex1---OOP/wiki/Functions) 
-
+### [3. Complex_function](https://github.com/lidorT/Ex1---OOP/wiki/complex_function)
 
 
 ## Sources:
