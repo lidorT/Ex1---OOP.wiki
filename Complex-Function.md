@@ -80,4 +80,22 @@ first we crate an int counter , a double named sum a temp node named temp , a te
 
 **public String toString()-** This function prints a string of the current ComplexFunction. to do so we first check if this complexfunction arrayList is empty and if it so we return null if its not empty then we create an iterator and a temp Node and a String name ans, then we set temp to be the iter.next ( each time the node in the list ) and we check his left and right , and send them to toString of a polynom inside this iterator each run we also has a while loop that gets the relevent opreator and adds it to the string with the characters ',' , '(' , ')' at the right order . at the end we return ans which now contains the correct order of the string.
 
+**boolean equals(Object obj)-** This is a boolean function that compare between 2 ComplexFunction if they are equal the function return true, else she return false. the idea between this function is that we created an array at the size of 100, we insert to each index in the array a random numerical number. after that we send each index of the array to f(x) when x is the value inside the array's index and checks if both functions (this and obj) have the same value with the same x, after 100 runs if it falls even one time we can return the false because the functions are not equal, notice that this method is not providing a 100% correct answer because you can't really check functions perferctly an issue is wrriten about this subject.
+
+### Private Functions :
+
+**private double calcF(Node temp,double x)-** This private function calculating function value at point x for a giving Node temp. temp - requested Node x - double inoput , sum -stabilizes the function value at point x for the specific Node temp.  we use switch and cases according to the operator and sends each time the node left and rights polynoms to f(x) of polynoms thats how we eventually return each Node value / min or max correctly.
+
+**private Iterator<ComplexFunction.Node> iteretor()-** -This function return an iterator that represent: this.PolynomList.iterator();
+
+**private String clear_spaces (String s)-** This function gets a string and returns it without spaces for example: input : "3x^2 + 6x^3" and output will be : "3x^2+6x^3" , we do that with the java built command replaceall(" ","") means we simply replace each " " to "". 
+
+**private int Close_Index (String s)-** -This function returns an index of the first character ')' using indexOf( ')' ) we created this function just so that the entire code itself will be easier to read inside the complex functions above.
+
+**private int Open_Index (int index, String str)-** this function returns an index of the open character '(' that belong to the close character ')' in index "index" from the input. we do this with a loop that goes backward from the given index till it finds the character '(' and return its 'i' index.
+
+**private int Comma_Index (int index, String str)-** This function returns an index of the character ',' that belong to the close character ')' in index "index" from the input. this functions uses a backward loop that runs from the given index till it finds the comma index and return its index.
+
+**private Operation get_op(int Index, String str)-** This function return an operation witch found before the open character '(' in index "index" from the input. index is the index of the open character '(' to do so we create a String named temp whichi is a substring of the given string from (Index-3, Index) we temp string now 4 times and if it is equal to "mul" / "div" / "min" / "max" we return its operator correctly if its not equal to one of those strings we change temp to be substring(Index-4,Index) (we assume here that it may be a 4 digits operator) so we will check it again with "plus" or "comp" at the end we will return the operation.
+
 
