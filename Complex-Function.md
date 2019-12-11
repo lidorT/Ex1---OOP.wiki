@@ -1,4 +1,4 @@
-#Complex Function
+# Complex Function
 #### * This class represents a ComplexFunction which is a combination of number of Polynoms at the form of : " Operator(Polynom,Polynom) ".
 
 #### * ComplexFunction is able to hold n Polynoms and n/2 Operators at the form of:
