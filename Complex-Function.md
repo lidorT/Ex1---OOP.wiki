@@ -1,6 +1,6 @@
 # Complex Function
 #### * This class represents a ComplexFunction which is a combination of number of Polynoms at the form of : " Operator(Polynom,Polynom) ".
-
+#### * © authors: Lidor and Zohar.
 #### * ComplexFunction is able to hold n Polynoms and n/2 Operators at the form of:
 #### Operator(Operator(Polynom,Polynom),Operator(Polynom,Polynom)) for example.
 #### * This class supports number of mathematical methods such as multiply,divide,plus and more.
