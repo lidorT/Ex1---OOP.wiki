@@ -19,6 +19,7 @@ On this wiki we will explain every method that we crate for each object.
 
 ## Other Classes:
 ### [1. Range ](https://github.com/lidorT/Ex1---OOP/wiki/Range)
+### [2. Function.GUI ] (https://github.com/lidorT/Ex1---OOP/wiki/Functions_GUI)
 
 ## Sources:
 
